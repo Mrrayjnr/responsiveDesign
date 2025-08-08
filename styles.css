@@ -1,0 +1,38 @@
+.navbar-nav{
+    background-color: black!important;
+}
+
+.bgJumbo{
+    height: 80vh;
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRm2nLL6LD7PxhErqK5YeIp_l3mi0vArcos5g&s");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    position: relative;
+}
+
+.bgJumboText{
+    position: absolute;
+    right: 22rem;
+    bottom: 0;
+}
+
+.castImg{
+    width: 80px;
+}
+
+
+.bgJumbo2{
+    height: 50vh;
+    background-image: url("https://www.shortlist.com/media/imager/202101/51260-posts.article_md.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    position: relative;
+}
+
+.bgJumboText2{
+    position: absolute;
+    right: 22rem;
+    bottom: 0;
+}
